@@ -1,6 +1,6 @@
 |Sl no.  |                     Questions                                        |                    Answers                  | Objectives | Functions | Constraints|
 |---|----------------------------------------------------------------------------|---------------------------------------------|------------|-----------|------|
-1|How much space should it occupy (preferred dimensions)?|Small yet eye-catching| yes | - | - |
+1|How much space should it occupy (preferred dimensions)?|Less than 12 sq ft|-| - |yes|
 2|What is the budget?|INR 5000| - | - | yes |
 3|What should be the maximum weight?|Should be sturdy on the table top|yes|-|-|
 4|Do you want it to be interactive (use of any kind of sensors)?|	Yes, it should be sensitive to touch|-|yes|-|
