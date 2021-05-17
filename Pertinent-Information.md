@@ -1,6 +1,7 @@
 # Need Statement: A science and automata museum is interested in exhibiting interactive and decorative science models in an event. So, the museum is looking for nominations.
 ### Theme: Decoratives-Kinetic Sculpture:
-Kinetic design, beside design qualities possess some types of physical movement as additional value. Kinetic design can reposition parts of their structure, and in that way change appearance of the product, change functions or add other qualities and transformation possibilities. In the 21st Century, new technologies, new materials are opening new frontiers of product development in order to respond to the requirements: demand, the market, space or environmental conditions.
+
+Kinetic sculpture, sculpture in which movement (as of a motor-driven part or a changing electronic image) is a basic element.
 
 ### Components and sub-components needed for the project:
 |Sl.No.|Components or Parts used|Mechanism/working Principle Identified|
