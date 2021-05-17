@@ -1,6 +1,6 @@
 |Sl no.  |                     Questions                                        |                    Answers                  | Objectives | Functions | Constraints|
 |---|----------------------------------------------------------------------------|---------------------------------------------|------------|-----------|------|
-1|How much space should it occupy (preferred dimensions)?|Less than 12 sq ft|-|- |:heavy_check_mark:|
+1|How much space should it occupy (preferred dimensions)?|Less than 10 sq ft|-|- |:heavy_check_mark:|
 2|What is the budget?|INR 5000| - | - | :heavy_check_mark: |
 3|What should be the maximum weight?|Should be sturdy on the table top|:heavy_check_mark:|-|-|
 4|Do you want it to be interactive (use of any kind of sensors)?|	Yes, it should be sensitive to surrounding light|-|:heavy_check_mark:|-|
@@ -25,8 +25,8 @@
 | Observation |                       Outcomes                                             |
 |-------------|----------------------------------------------------------------------------|
 |Objectives|The designed cost-effective artifact should have a unique design made with sturdy materials to make sure the maintenance required is minimal which creates interesting patterns upon moving(for example rotation) acting as a source of ambient light to its surroundings. The device should look clean with no wires visible|
-|Constraints|The entire artifact should be built while keeping the costs below INR 5000. The maximum area it can occupy, either wall mount or tabletop is 12sq. ft. The device should be capable to run for 6 hours at the least continuously.
+|Constraints|The entire artifact should be built while keeping the costs below INR 5000. The maximum area it can occupy, either wall mount or tabletop is 10sq. ft. The device should be capable to run for 6 hours at the least continuously.
 |Functions|The artifact should be capable of being turned on and off with a remote or a mobile device. It should sense the lights in the surroundings or the time of the day and automatically switch on and off the built-in ambient lights.|
 
 ## Problem Definition Version 1
-An artifact must be built within INR 5000 which produces interesting patterns which are pleasing to look at. The artifact should also act as a source of ambient light that turns on and off based on the time of the day or the surrounding lighting condition. It should be extremely durable capable of working everyday for minimum of 6 hours with little to no maintenance.The artifact should look clean with no circuitry sticking out.
+An artifact must be built within INR 5000 and occupy a maximum of 10 sq. ft which produces interesting patterns upon motion that are pleasing to look at. The artifact should also act as a source of ambient light that turns on and off based on the time of the day or the surrounding lighting condition, the ambient light and the movement of the device should be controllable by a remote device or a phone. It should be extremely durable capable of working everyday for minimum of 6 hours with little to no maintenance. The artifact should look clean with no circuitry sticking out.
