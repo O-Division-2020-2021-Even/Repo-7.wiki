@@ -42,7 +42,7 @@ The weightless electronic kinetic light balls and kinetic light tubes are design
 
 ![](https://byiba.com/wp-content/uploads/2020/02/KINETIC-LIGHTING-001.png)
 
-### 5)Outdoor, animated artwork:
+### 5)Animated artwork:
 
 Technology is the key factor in the realization of Multiverse a new digital sculpture & animated artwork by Can Buyukberber . In collaboration with Obscura Digital, selected animated artworks from “Multiverse” series became a part of 60 feet tall permanent outdoor LED installation at MGM National Harbor, Washington D.C.
 
