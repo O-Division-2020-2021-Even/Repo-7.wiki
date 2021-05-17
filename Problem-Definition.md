@@ -16,6 +16,12 @@
 14|Will it be used indoors or outdoors?|Indoors|-|-|yes|
 15|Do you prefer any color, design, or shape in particular?|No, but it has to be unique and different from the rest |yes|-|-|
 16|How do you want it to be enclosed?|Should be able to house all the circuit elements (no wires sticking out)|yes|-|-|
-17|What kind of lights would you prefer the most?|Lights that consume less energy and give off less heat|yes|-|-|
+17|What kind of lights would you prefer the most?|lights that consume less energy and give off less heat|yes|-|-|
 18|Will it be used on an everyday basis or only on special occasions?|Everyday|yes|-|-|
 19|On average, for how many hours do you want to use it in a day?|Minimum 6 hours|-|yes|-|
+
+## Information obtained through research and client interaction
+
+| Observation |                       Outcomes                                             |
+|-------------|----------------------------------------------------------------------------|
+|Objectives|The designed artifact should have a unique design creating interesting patters upon moving(for example rotation) which also acts as a source of ambient light.|
