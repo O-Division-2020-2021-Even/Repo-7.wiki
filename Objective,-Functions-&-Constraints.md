@@ -1,4 +1,4 @@
-|  |                     Questions                                        |                    Answers                  | Objectives | Functions | Constraints|
+|Sl no.  |                     Questions                                        |                    Answers                  | Objectives | Functions | Constraints|
 |---|----------------------------------------------------------------------------|---------------------------------------------|------------|-----------|------|
 1|How much space should it occupy (preferred dimensions)?|Small yet eye-catching| yes | - | - |
 2|What is the budget?|INR 5000| - | - | yes |
