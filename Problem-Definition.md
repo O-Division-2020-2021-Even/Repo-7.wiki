@@ -26,4 +26,4 @@
 |-------------|----------------------------------------------------------------------------|
 |Objectives|The designed cost-effective artifact should have a unique design made with sturdy materials to make sure the maintenance required is minimal which creates interesting patterns upon moving(for example rotation) acting as a source of ambient light to its surroundings.|
 |Constraints|The entire artifact should be built while keeping the costs below INR 5000. The maximum area it can occupy, either wall mount or tabletop is 12sq. ft. The device should be capable to run for 6 hours at the least continuously.
-|Functions|The artifact should be capable of being turned on and off with a remote or a mobile device. It should sense the lights in the surrounding or the time of the day and automatically switch on and off the ambient lights.|
+|Functions|The artifact should be capable of being turned on and off with a remote or a mobile device. It should sense the lights in the surrounding or the time of the day and automatically switch on and off the built in ambient lights.|
