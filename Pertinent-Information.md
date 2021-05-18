@@ -1,6 +1,8 @@
 # Need Statement: A science and automata museum is interested in exhibiting interactive and decorative science models in an event. So, the museum is looking for nominations.
 ### Theme: Decoratives-Kinetic Sculpture:
 
+Decoratives are things that are aesthetically pleasing to look at.
+
 Kinetic sculpture, sculpture in which movement (as of a motor-driven part or a changing electronic image) is a basic element.
 
 ### Components and sub-components needed for the project:
