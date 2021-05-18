@@ -63,7 +63,7 @@ David C Roy is a master on kinetic art in this unique scuplture called the storm
 ### DIY an Interactive Kinetic Light Sculpture
 
 The Shy Machine is a motion activated, sound reactive, environmentally adaptive and arduino-powered kinetic light sculpture. When it detects motion via a PIR sensor, the shell-like robot takes a reading of the ambient sound level using an internal microphone. If things are sufficiently quiet, it opens up using a stepper motor and lead screw, revealing a rainbow of colors provided by an array of RGB LEDs inside.
-This piece requires interactions to run. A passive infrared sensor is triggered when motion (more accurately body heat) present in the room. At that moment, the machine takes a quick burst of noise sampling from a microphone amplifier sensor. It measures this sample against a baseline and decides what actions to do next. Depending on the situation, it’ll open or close by running a special type of motor to a predetermined distance. 
+This piece requires interactions to run. A passive infrared sensor is triggered when motion (more accurately body heat) present in the room. At that moment, the machine takes a quick burst of noise sampling from a microphone amplifier sensor. It measures this sample against a baseline and decides what actions to do next. Depending on the situation, it’ll open or close by running a special type of motor to a predetermined distance. However, without interaction it sits silent, dark, motionless and in the exact position in which it was last left. 
 
 ![](https://i2.wp.com/www.open-electronics.org/wp-content/uploads/2018/09/light1.jpg?w=1000&ssl=1)
 
@@ -78,11 +78,11 @@ This piece requires interactions to run. A passive infrared sensor is triggered 
 
 |Sl.No.|Component|Cost in Rs.|
 |------|---------|----|
-|1.|WS2811 LEDs|700*1|
-|2.|Micro servo motors|300*3|
-|3.|5V 4A Power supply|2,700*1|
-|4.|Arduino Uno/Nano/NodeMCU|1000*2|
-|5.|Power Cable|250*1|
+|1.|WS2811 LEDs|700*1=700|
+|2.|Micro servo motors|300*3=900|
+|3.|5V 4A Power supply|2,700*1=2,700|
+|4.|Arduino Uno/Nano/NodeMCU|1,000*2=2,000|
+|5.|Power Cable|250*1=250|
 |6.|Casing and sculpting materials|2,000|
 ||Total Cost|Rs.8,550|
 
