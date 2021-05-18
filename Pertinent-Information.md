@@ -58,6 +58,15 @@ David C Roy is a master on kinetic art in this unique scuplture called the storm
 
 ![](https://images.squarespace-cdn.com/content/v1/534da071e4b09a268e6bd84a/1615749498039-0YPB7VA0QDE7YP99UAO1/ke17ZwdGBToddI8pDm48kCKhWXsKadj3zcpk2sVpIMt7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QPOohDIaIeljMHgDF5CVlOqpeNLcJ80NK65_fV7S1UTRpXSElmdLLIBn3azmEfM70U1SrxIAYDpPyH9fuyefO5udReAk3SAnNrQAcv_Hqqw/Storm+1500+px+wide.jpg?format=750w)
 
+### DIY an Interactive Kinetic Light Sculpture
+
+The Shy Machine is a motion activated, sound reactive, environmentally adaptive and arduino-powered kinetic light sculpture. When it detects motion via a PIR sensor, the shell-like robot takes a reading of the ambient sound level using an internal microphone. If things are sufficiently quiet, it opens up using a stepper motor and lead screw, revealing a rainbow of colors provided by an array of RGB LEDs inside.
+This piece requires interactions to run. A passive infrared sensor is triggered when motion (more accurately body heat) present in the room. At that moment, the machine takes a quick burst of noise sampling from a microphone amplifier sensor. It measures this sample against a baseline and decides what actions to do next. Depending on the situation, it’ll open or close by running a special type of motor to a predetermined distance. 
+
+![](https://i2.wp.com/www.open-electronics.org/wp-content/uploads/2018/09/light1.jpg?w=1000&ssl=1)
+
+
+
 
 
 
