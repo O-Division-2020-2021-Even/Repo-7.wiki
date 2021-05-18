@@ -84,7 +84,7 @@ This piece requires interactions to run. A passive infrared sensor is triggered 
 |4.|Arduino Uno/Nano/NodeMCU|1000*2|
 |5.|Power Cable|250*1|
 |6.|Casing and sculpting materials|2,000|
-||Total Cost in Rs.|8,550|
+||Total Cost|Rs.8,550|
 
 
 
