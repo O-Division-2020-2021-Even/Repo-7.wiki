@@ -10,11 +10,12 @@ Kinetic sculpture, sculpture in which movement (as of a motor-driven part or a c
 |------|------------------------|--------------------------------------|
 |1|WS2811 LEDs|Electroluminescence (EL)|
 |2|Servo motors|Drives the kinetic properties|
-|3|5V 4A Power Supply|Switching plugtop power supply with fixed UK plug and a fitted 2.5mm DC plug connector|
+|3|5V 4A Power Supply|Switching plug top power supply with fixed UK plug and a fitted 2.5mm DC plug connector|
 |4|Arduino Uno/Nano/NodeMCU|Transfers sensor data|
 |5|Power cable|Power transmission and distribution|
 |6|Kinetic light diffusing cover|Allows light to pass through it|
 |7|Code|Drives gradients between colors stored in a palette|
+|8|Sculpting material(wood,plastic,cardboard)|To form the moving patterns|
 
 Links:
 https://github.com/simion-iulian/wavelamp/blob/master/Triangle.ino
@@ -51,6 +52,11 @@ Technology is the key factor in the realization of Multiverse a new digital scul
 
 ![](https://pro2-bar-s3-cdn-cf5.myportfolio.com/8d239c939ed8f0c67189c61f7fe892da/6d2d4931-809b-451a-9a86-4f0dbe1082df_rw_1200.jpg?h=b449bd325db6a7e8acb16977156cc368)
 
+### 6)Storm by David C Roy
+
+David C Roy is a master on kinetic art in this unique scuplture called the storm he has brilliantly brought together multiple singular rotatory kinetic sculptures while form a beautiful storm like pattern.
+
+![](https://images.squarespace-cdn.com/content/v1/534da071e4b09a268e6bd84a/1615749498039-0YPB7VA0QDE7YP99UAO1/ke17ZwdGBToddI8pDm48kCKhWXsKadj3zcpk2sVpIMt7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QPOohDIaIeljMHgDF5CVlOqpeNLcJ80NK65_fV7S1UTRpXSElmdLLIBn3azmEfM70U1SrxIAYDpPyH9fuyefO5udReAk3SAnNrQAcv_Hqqw/Storm+1500+px+wide.jpg?format=750w)
 
 
 
