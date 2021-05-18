@@ -9,13 +9,15 @@ Kinetic sculpture, sculpture in which movement (as of a motor-driven part or a c
 |Sl.No.|Components or Parts used|Mechanism/working Principle Identified|
 |------|------------------------|--------------------------------------|
 |1|WS2811 LEDs|Electroluminescence (EL)|
-|2|Servo motors|Drives the kinetic properties|
+|2|Micro servo motors|Drives the kinetic properties|
 |3|5V 4A Power Supply|Switching plug top power supply with fixed UK plug and a fitted 2.5mm DC plug connector|
 |4|Arduino Uno/Nano/NodeMCU|Transfers sensor data|
 |5|Power cable|Power transmission and distribution|
 |6|Kinetic light diffusing cover|Allows light to pass through it|
 |7|Code|Drives gradients between colors stored in a palette|
 |8|Sculpting material(wood,plastic,cardboard)|To form the moving patterns|
+
+The above parts are available in Amazon
 
 Links:
 https://github.com/simion-iulian/wavelamp/blob/master/Triangle.ino
@@ -64,6 +66,28 @@ The Shy Machine is a motion activated, sound reactive, environmentally adaptive 
 This piece requires interactions to run. A passive infrared sensor is triggered when motion (more accurately body heat) present in the room. At that moment, the machine takes a quick burst of noise sampling from a microphone amplifier sensor. It measures this sample against a baseline and decides what actions to do next. Depending on the situation, it’ll open or close by running a special type of motor to a predetermined distance. 
 
 ![](https://i2.wp.com/www.open-electronics.org/wp-content/uploads/2018/09/light1.jpg?w=1000&ssl=1)
+
+### Available in
+1)Alibaba.com
+
+2)Flipkart
+
+3)The Light Kart
+
+### Cost Estimation for existing solution
+
+|Sl.No.|Component|Cost in Rs.|
+|------|---------|----|
+|1.|WS2811 LEDs|700*1|
+|2.|Micro servo motors|300*3|
+|3.|5V 4A Power supply|2,700*1|
+|4.|Arduino Uno/Nano/NodeMCU|1000*2|
+|5.|Power Cable|250*1|
+|6.|Casing and sculpting materials|2,000|
+||Total Cost in Rs.|8,550|
+
+
+
 
 
 
