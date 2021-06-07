@@ -5,6 +5,11 @@
 |1|Sensitive to surrounding lights|Should be able to detect light level|
 | | |Should be able to send commands due to the current light level|
 | | |Should perform  certain task due to the command|
+|2|Must be remotely controllable| Must be able to accept user command|
+| | | Must perform certain task specified by the user command|
+| | | Must indicate completion of task|
+| | | Must indicate if task is already being performed |
+
 
 
 
