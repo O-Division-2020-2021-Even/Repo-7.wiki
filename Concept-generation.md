@@ -2,6 +2,9 @@
 
 | Serial No. | Functions from User Perspective | Functions from Designer perspective |
 |------------|---------------------------------|-------------------------------------|
+|1|Sensitive to surrounding lights|Should be able to detect light level|
+| | |Should be able to send commands due to the current light level|
+| | |Should perform  certain task due to the command|
 
 
 
