@@ -1,4 +1,4 @@
-##Establishing functions 
+## Establishing functions 
 
 | Serial No. | Functions from User Perspective | Functions from Designer perspective |
 |------------|---------------------------------|-------------------------------------|
@@ -11,7 +11,14 @@
 | | | Must indicate if task is already being performed |
 |3|The artifact should include some kind of movement| The patterns in artifact must move|
 | | | The movement should be calculated in such a way that aesthetic patterns are created|
-| | | 
+|4| We should be able to change the patterns| create multiple possible movements|
+| | | Name the different movements created |
+| | | Accept user command for the desired pattern|
+| | | Read command and perform specified pattern|
+|5|Should be able to turn on and off when desired form anywhere| Read command made from large distance|
+| | | perform certain task specified by the command|
+
+
 
 
 
