@@ -4,11 +4,11 @@
 |------------|---------------------------------|-------------------------------------|
 |1|Sensitive to surrounding lights|Should be able to detect light level|
 | | |Should be able to send commands due to the current light level|
-| | |Should perform  certain task due to the command|
+| | |Should perform the certain task due to the command|
 |2|Must be remotely controllable| Must be able to accept user command|
-| | | Must perform certain task specified by the user command|
+| | | Must perform the certain task specified by the user command|
 | | | Must indicate completion of task|
-| | | Must indicate if task is already being performed |
+| | | Must indicate if the task is already being performed |
 |3|The artifact should include some kind of movement| The patterns in artifact must move|
 | | | The movement should be calculated in such a way that aesthetic patterns are created|
 |4| We should be able to change the patterns| create multiple possible movements|
@@ -16,7 +16,7 @@
 | | | Accept user command for the desired pattern|
 | | | Read command and perform specified pattern|
 |5|Should be able to turn on and off when desired form anywhere| Read command made from large distance|
-| | | perform certain task specified by the command|
+| | | perform the certain task specified by the command|
 |6|Should be able to select speed| Create options for varying speed|
 | | | Display the current speed option|
 | | | Accept command for required speed among the available options|
@@ -46,11 +46,11 @@
 | 7 | Turn on and off according to requirements | Switch | Phone | Voice sensor | Remote |
 | 8 | Provision to be mounted on wall | Slot | Thread/string | 
  
-## Conceptual deign 1
+## Conceptual design 1
 ![](https://github.com/O-Division-2020-2021-Even/Repo-7/blob/main/wiki_images/Untitled-2.jpg)
-## Conceptual deign 2
+## Conceptual design 2
 ![](https://github.com/O-Division-2020-2021-Even/Repo-7/blob/main/wiki_images/WhatsApp%20Image%202021-06-07%20at%2011.05.51%20PM.jpeg)
-## Conceptual deign 3
+## Conceptual design 3
 ![](https://github.com/O-Division-2020-2021-Even/Repo-7/blob/main/wiki_images/WhatsApp%20Image%202021-06-07%20at%2011.05.51%20PM%20(1).jpeg)
-## Conceptual deign 4
+## Conceptual design 4
 ![](https://github.com/O-Division-2020-2021-Even/Repo-7/blob/main/wiki_images/WhatsApp%20Image%202021-06-07%20at%2011.05.51%20PM%20(2).jpeg)
