@@ -46,3 +46,11 @@
 | 7 | Turn on and off according to requirements | Switch | Phone | Voice sensor | Remote |
 | 8 | Provision to be mounted on wall | Slot | Thread/string | 
  
+## Conceptual deign 1
+![](https://github.com/O-Division-2020-2021-Even/Repo-7/blob/main/wiki_images/Untitled-2.jpg)
+## Conceptual deign 2
+![](https://github.com/O-Division-2020-2021-Even/Repo-7/blob/main/wiki_images/WhatsApp%20Image%202021-06-07%20at%2011.05.51%20PM.jpeg)
+## Conceptual deign 3
+![](https://github.com/O-Division-2020-2021-Even/Repo-7/blob/main/wiki_images/WhatsApp%20Image%202021-06-07%20at%2011.05.51%20PM%20(1).jpeg)
+## Conceptual deign 4
+![](https://github.com/O-Division-2020-2021-Even/Repo-7/blob/main/wiki_images/WhatsApp%20Image%202021-06-07%20at%2011.05.51%20PM%20(2).jpeg)
