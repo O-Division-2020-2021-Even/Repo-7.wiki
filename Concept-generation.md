@@ -1,3 +1,10 @@
+##Establishing functions 
+
+| Serial No. | Functions from User Perspective | Functions from Designer perspective |
+|------------|---------------------------------|-------------------------------------|
+
+
+
 ## Morphological Chart
 
 | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
