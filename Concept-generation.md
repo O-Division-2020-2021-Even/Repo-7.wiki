@@ -17,6 +17,11 @@
 | | | Read command and perform specified pattern|
 |5|Should be able to turn on and off when desired form anywhere| Read command made from large distance|
 | | | perform certain task specified by the command|
+|6|Should be able to select speed| Create options for varying speed|
+| | | Display the current speed option|
+| | | Accept command for required speed among the available options|
+| | | Change speed to selected option |
+| | | Display selected speed option |
 
 
 
