@@ -9,6 +9,9 @@
 | | | Must perform certain task specified by the user command|
 | | | Must indicate completion of task|
 | | | Must indicate if task is already being performed |
+|3|The artifact should include some kind of movement| The patterns in artifact must move|
+| | | The movement should be calculated in such a way that aesthetic patterns are created|
+| | | 
 
 
 
