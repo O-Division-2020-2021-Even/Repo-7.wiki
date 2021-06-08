@@ -28,6 +28,10 @@
 | | | Should display if the artifact is running on battery or mains|
 
 
+     
+![](https://github.com/O-Division-2020-2021-Even/Repo-7/blob/main/Function%20Tree.png)
+
+
 
 
 
