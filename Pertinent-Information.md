@@ -1,7 +1,9 @@
 # Need Statement: A science and automata museum is interested in exhibiting interactive and decorative science models in an event. So, the museum is looking for nominations.
 ### Introduction
 We live in an era where we are transitioning from decorates which sometimes seem to be overdone to the idea of minimalism spreading like wildfire. To keep things interesting the concept of motion was introduced and that’s where the kinetic sculptures enter and stand tall. It becomes necessary to be able to push our creativity to abide by the given norms and yet create something beautiful.
+
 This module guides us from the basics of defining the problem to the complexities of the build and the components involved. We earn to deconstruct a design to its bare bones and determine every task it has to perform for the system to work in its entirety to create something unique which catches the eye.
+
 The process of the project helps us to learn how to communicate professionally and to work together, to lead a team but most importantly, we learn how to research and study a subject that is foreign to us.
 ## Theme: Decoratives-Kinetic Sculpture:
 Kinetic sculpture, sculpture in which movement (as of a motor-driven part or a changing electronic image) is a basic element.
